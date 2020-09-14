@@ -12,4 +12,7 @@
 
 ### Http Request with cache and middleware
 
+### Generate Named Route
+- https://pub.dev/packages/auto_route
+
 ### Localization
